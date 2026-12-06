@@ -1,0 +1,52 @@
+project:
+  type: website
+  output-dir: docs
+  resources:
+    - pubs/
+    - CV/
+    - images/
+
+website:
+  title: "Sarah T. Friedman"
+  description: "Research Fish Biologist · Evolutionary Biology, Functional Morphology & Ichthyology"
+  site-url: "https://stfriedman.github.io"
+  open-graph: true
+  twitter-card: true
+  back-to-top-navigation: true
+  navbar:
+    background: light
+    border: true
+    pinned: true
+    left:
+      - href: research.qmd
+        text: Research
+      - href: publications.qmd
+        text: Publications
+      - href: teaching.qmd
+        text: Teaching
+      - href: tools.qmd
+        text: Data Tools
+      - href: cv.qmd
+        text: CV
+    right:
+      - icon: mortarboard-fill
+        href: https://scholar.google.com/citations?user=bPl6_58AAAAJ&hl=en
+        aria-label: Google Scholar
+      - icon: github
+        href: https://github.com/stfriedman
+        aria-label: GitHub
+  page-footer:
+    border: true
+    left: "© 2026 Sarah T. Friedman"
+    right: "Built with [Quarto](https://quarto.org)"
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+    toc-location: right
+    toc-title: "On this page"
+    smooth-scroll: true
+    link-external-newwindow: true
+    code-copy: true

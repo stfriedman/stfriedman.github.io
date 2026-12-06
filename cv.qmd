@@ -1,0 +1,427 @@
+---
+title: "Curriculum Vitae"
+toc: true
+---
+::: {.cv-actions}
+[<i class="bi bi-file-earmark-pdf"></i> Download CV (PDF)](CV/Friedman_CV.pdf){.btn-soft}
+:::
+
+::: {.cv-header}
+
+::: {.cv-header-block}
+[Current positions]{.cv-label}
+
+**Research Fish Biologist**  
+NOAA Fisheries, Alaska Fisheries Science Center
+
+**Affiliate Faculty**  
+School of Aquatic and Fishery Sciences, University of Washington
+:::
+
+::: {.cv-header-block}
+[Contact]{.cv-label}
+
+<i class="bi bi-envelope"></i> [sarah.friedman@noaa.gov](mailto:sarah.friedman@noaa.gov)  
+<i class="bi bi-mortarboard-fill"></i> [Google Scholar](https://scholar.google.com/citations?user=bPl6_58AAAAJ&hl=en)  
+<i class="bi bi-github"></i> [GitHub](https://github.com/sarahfriedman-NOAA)
+:::
+
+::: {.cv-header-block}
+[Address]{.cv-label}
+
+NOAA Fisheries  
+Alaska Fisheries Science Center  
+7600 Sand Point Way  
+Seattle, WA 98115
+:::
+
+:::
+
+
+
+## Professional Positions
+
+::: {.cv-item}
+::: {.cv-date}
+2026 – Present
+:::
+::: {.cv-body}
+**Affiliate Faculty** [School of Aquatic and Fishery Sciences, University of Washington]{.cv-sub}
+:::
+:::
+
+::: {.cv-item}
+::: {.cv-date}
+2021 – Present
+:::
+::: {.cv-body}
+**Research Fish Biologist** [NOAA Fisheries, Alaska Fisheries Science Center, Seattle, WA]{.cv-sub}
+:::
+:::
+
+::: {.cv-item}
+::: {.cv-date}
+2020 – 2021
+:::
+::: {.cv-body}
+**Hutchinson Environmental Postdoctoral Fellow** [Department of Ecology and Evolutionary Biology, Yale University]{.cv-sub}
+:::
+:::
+
+## Education
+
+::: {.cv-item}
+::: {.cv-date}
+2015 – 2020
+:::
+::: {.cv-body}
+**Ph.D. in Ecology**, University of California, Davis [Thesis: *The Evolution of Morphological Diversity in Teleost Fishes* · Advisor: Dr. Peter C. Wainwright]{.cv-sub}
+:::
+:::
+
+::: {.cv-item}
+::: {.cv-date}
+2010 – 2014
+:::
+::: {.cv-body}
+**B.S. in Aquatic and Fishery Sciences**, University of Washington [Minor in Marine Biology · Advisor: Dr. Ted W. Pietsch]{.cv-sub}
+:::
+:::
+
+## Publications
+
+My 24 peer-reviewed articles, with PDFs and DOIs, are listed on the [Publications](publications.qmd) page.
+
+### Manuscripts in progress
+
+::: {.cv-item}
+::: {.cv-date}
+In review
+:::
+::: {.cv-body}
+Friedman, S.T., Hoff, G.R., Anderson, C.B., Rojas, P.G., and Laman, E.A. *Standardizing density factors for volumetric haul weight estimation in Alaska groundfish surveys.*
+:::
+:::
+
+### Book chapters
+
+::: {.cv-item}
+::: {.cv-date}
+2022
+:::
+::: {.cv-body}
+Vaz, D., Martinez, C., Friedman, S.T., and Rizzato, P. *Taxonomy and Morphology.* Chapter 6 in *Methods for Fish Biology*. American Fisheries Society, Bethesda, Maryland.
+:::
+:::
+
+## Grants, Awards & Fellowships
+
+::: {.cv-item}
+::: {.cv-date}
+2022 – 2024
+:::
+::: {.cv-body}
+French Foundation for Biodiversity Research — *Phenofish Datashare*
+:::
+:::
+
+::: {.cv-item}
+::: {.cv-date}
+2020
+:::
+::: {.cv-body}
+NSF Postdoctoral Research Fellowship in Biology ($138,000; declined)  
+Hutchinson Postdoctoral Fellowship, Yale University  
+Wake Award for Best Student Presentation, SICB Conference
+:::
+:::
+
+::: {.cv-item}
+::: {.cv-date}
+2019
+:::
+::: {.cv-body}
+W.D. Hamilton Award finalist, Honorable Mention ($500)  
+UC Davis Outstanding Graduate Student Teaching Award ($500)  
+UC Davis Center for Population Biology Travel Award ($1,500)
+:::
+:::
+
+::: {.cv-item}
+::: {.cv-date}
+2017
+:::
+::: {.cv-body}
+Ecology Student Endowment ($2,475)  
+Elizabeth P. Wood Fellowship ($2,072)  
+Graduate Group in Ecology Fellowship ($11,864)
+:::
+:::
+
+::: {.cv-item}
+::: {.cv-date}
+2016
+:::
+::: {.cv-body}
+Center for Population Biology Research Award ($1,385)  
+Ecology Student Endowment ($2,310)  
+Stephen and Ruth Wainwright Endowed Fellowship ($2,500)  
+Ted and Silvia Hillyer Fellowship ($1,000)  
+James P. Michelleti Research Fellowship ($7,319)  
+Graduate Group in Ecology Fellowship ($18,876)
+:::
+:::
+
+## Mentorship
+
+::: {.cv-item}
+::: {.cv-date}
+2024 – Present
+:::
+::: {.cv-body}
+Jenny Gardner [Graduate Student, University of Washington]{.cv-sub}
+:::
+:::
+
+::: {.cv-item}
+::: {.cv-date}
+2022 – 2025
+:::
+::: {.cv-body}
+Alexandra Dowlin [NOAA scientist]{.cv-sub}
+:::
+:::
+
+::: {.cv-item}
+::: {.cv-date}
+2022 – 2024
+:::
+::: {.cv-body}
+Ayomikun Akinrinade [Graduate Student, University of California, Irvine]{.cv-sub}
+:::
+:::
+
+## Teaching Experience
+
+::: {.cv-item}
+::: {.cv-date}
+2022 – 2026
+:::
+::: {.cv-body}
+**Guest Lecturer**, *Biology of Fishes*, University of Washington
+:::
+:::
+
+::: {.cv-item}
+::: {.cv-date}
+2018 – 2020
+:::
+::: {.cv-body}
+**Lab Instructor**, *Evolution and Ecology (BIS 2B)*, UC Davis
+:::
+:::
+
+::: {.cv-item}
+::: {.cv-date}
+2019
+:::
+::: {.cv-body}
+**Teaching Assistant**, *Life in the Sea (EVE 12)*, UC Davis  
+**Teaching Assistant**, *Data Carpentry in R*, UC Davis
+:::
+:::
+
+::: {.cv-item}
+::: {.cv-date}
+2015 – 2018
+:::
+::: {.cv-body}
+**Instructor**, *Biodiversity of Fishes*, UC Davis
+:::
+:::
+
+## Invited Seminars
+
+::: {.cv-item}
+::: {.cv-date}
+2023
+:::
+::: {.cv-body}
+University of Washington, SAFS Autumn Seminar Series
+:::
+:::
+
+::: {.cv-item}
+::: {.cv-date}
+2022
+:::
+::: {.cv-body}
+Korean Federation of Fisheries Science and Technology Societies (KOFFST) International Conference
+:::
+:::
+
+::: {.cv-item}
+::: {.cv-date}
+2021
+:::
+::: {.cv-body}
+Yale University, Yale Institute of Biospheric Sciences
+:::
+:::
+
+::: {.cv-item}
+::: {.cv-date}
+2020
+:::
+::: {.cv-body}
+University of Minnesota, Mankato, Ecology and Evolutionary Biology
+:::
+:::
+
+## Recent Conference Presentations
+
+::: {.cv-item}
+::: {.cv-date}
+Jan 2024
+:::
+::: {.cv-body}
+Friedman, S. and Muñoz, M. *A latitudinal gradient of deep-sea invasions for marine fishes.* Oral presentation, SICB, Seattle, WA.
+:::
+:::
+
+::: {.cv-item}
+::: {.cv-date}
+Jun 2020
+:::
+::: {.cv-body}
+Friedman, S., Collyer, M., Price, S., and Wainwright, P. *Divergent processes drive parallel evolution in marine and freshwater fishes.* Oral presentation (virtual), Evolution.
+:::
+:::
+
+::: {.cv-item}
+::: {.cv-date}
+Jan 2020
+:::
+::: {.cv-body}
+Friedman, S., Collyer, M., Price, S., and Wainwright, P. *Divergent processes drive parallel evolution in marine and freshwater fishes.* Oral presentation, SICB, Austin, TX.
+:::
+:::
+
+::: {.cv-item}
+::: {.cv-date}
+Sep 2019
+:::
+::: {.cv-body}
+Friedman, S., Price, S., and Wainwright, P. *Morphological diversification along the benthic–pelagic axis in marine teleosts.* Oral presentation, Gilbert Ichthyological Society, Eatonville, WA.
+:::
+:::
+
+::: {.cv-item}
+::: {.cv-date}
+Jun 2019
+:::
+::: {.cv-body}
+Friedman, S., Price, S., and Wainwright, P. *Getting to the bottom of it: Morphological diversification in benthic teleosts.* Oral presentation, Evolution, Providence, RI.
+:::
+:::
+
+## Professional Societies
+
+Evolution · Gilbert Ichthyological Society · Society for Integrative and Comparative Biology (SICB) · American Society of Ichthyologists and Herpetologists (ASIH)
+
+## Service & Outreach
+
+### Reviewer
+
+*Integrative and Comparative Biology*, *Systematic Biology*, *Journal of Anatomy*, *Journal of Fish Biology*, *The American Naturalist*, *Proceedings of the Royal Society B: Biological Sciences*, *Evolution*, *BMC Evolutionary Biology*, *Copeia*, *Scientific Reports*, *Nature Climate Change*, *Ecology and Evolution*, *Integrative Organismal Biology*, *Science*, *Paleobiology*, *PeerJ*, *Evolution Letters*, *Global Ecology and Biogeography*, *Marine Ecology Progress Series*, *PLOS*
+
+### Agency service
+
+::: {.cv-item}
+::: {.cv-date}
+2023 – 2026
+:::
+::: {.cv-body}
+**Author**, *Miscellaneous Species Chapter*, Ecosystem Status Report
+:::
+:::
+
+::: {.cv-item}
+::: {.cv-date}
+2022 – 2025
+:::
+::: {.cv-body}
+**Organizer**, *Groundfish Seminar Series*, NOAA Fisheries
+:::
+:::
+
+### Academic service
+
+::: {.cv-item}
+::: {.cv-date}
+2019
+:::
+::: {.cv-body}
+**Advisor**, Ask-An-Expert Booth, Division of Phylogenetics and Comparative Biology, annual SICB meeting
+:::
+:::
+
+::: {.cv-item}
+::: {.cv-date}
+2016
+:::
+::: {.cv-body}
+**Organizer & co-founder**, Graduate Group in Ecology Open Lab Meetings  
+**Reviewer**, UC Davis Graduate Group in Ecology Admissions Committee
+:::
+:::
+
+### Recent community outreach
+
+More detail on outreach is on the [Teaching, Mentorship & Outreach](teaching.qmd#outreach-and-public-engagement) page.
+
+::: {.cv-item}
+::: {.cv-date}
+2025 – 2026
+:::
+::: {.cv-body}
+**Scientist**, Fall Fisherman Festival, Seattle, WA
+:::
+:::
+
+::: {.cv-item}
+::: {.cv-date}
+2022 – 2026
+:::
+::: {.cv-body}
+**Presenter**, Ask-a-Scientist, Lakeside Middle School, Seattle, WA
+:::
+:::
+
+::: {.cv-item}
+::: {.cv-date}
+2021
+:::
+::: {.cv-body}
+**Presenter**, STEM Career Workshop for Girl Scouts  
+**Scientist**, Sci.CORPS Program, Yale Peabody Museum, New Haven, CT
+:::
+:::
+
+::: {.cv-item}
+::: {.cv-date}
+2019 – 2020
+:::
+::: {.cv-body}
+**Scientist Educator**, Skype A Scientist program
+:::
+:::
+
+::: {.cv-item}
+::: {.cv-date}
+2016 – 2020
+:::
+::: {.cv-body}
+**Presenter**, Biodiversity Day, Bohart Museum, Davis, CA
+:::
+:::

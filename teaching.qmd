@@ -1,0 +1,182 @@
+---
+title: "Teaching, Mentorship & Outreach"
+toc: true
+---
+
+::: {.lede}
+My teaching is guided by three core tenets: continually tailoring my methods to students, promoting critical thinking through engaging activities, and fostering an inclusive classroom environment. I carry the same approach into mentorship and into sharing fish science with the public.
+:::
+
+
+## Courses and research instruction
+
+::: {.cv-item}
+::: {.cv-date}
+2022 – 2026
+:::
+::: {.cv-body}
+**Guest Lecturer**, *Biology of Fishes* [School of Aquatic and Fishery Sciences, University of Washington]{.cv-sub}
+:::
+:::
+
+::: {.cv-item}
+::: {.cv-date}
+7 quarters
+:::
+::: {.cv-body}
+**Co-instructor**, *FishShapes* undergraduate research course (NSF-funded) [Co-taught across two cohorts (35 students), guiding students from hypothesis formation and group project selection to summer specimen data collection at the Smithsonian]{.cv-sub}
+
+Related resources: the [FishShapes dataset](https://doi.org/10.1002/ecy.3829) and a [practical guide to the course model](https://doi.org/10.1093/iob/obaa004).
+:::
+:::
+
+::: {.cv-item}
+::: {.cv-date}
+2018 – 2020
+:::
+::: {.cv-body}
+**Lab Instructor**, *Evolution and Ecology (BIS 2B)* [University of California, Davis]{.cv-sub}
+:::
+:::
+
+::: {.cv-item}
+::: {.cv-date}
+2019
+:::
+::: {.cv-body}
+**Teaching Assistant**, *Life in the Sea (EVE 12)* [University of California, Davis]{.cv-sub}
+:::
+:::
+
+::: {.cv-item}
+::: {.cv-date}
+2019
+:::
+::: {.cv-body}
+**Teaching Assistant**, *Data Carpentry in R* [University of California, Davis]{.cv-sub}
+:::
+:::
+
+::: {.cv-item}
+::: {.cv-date}
+2015 – 2018
+:::
+::: {.cv-body}
+**Instructor**, *Biodiversity of Fishes* [University of California, Davis]{.cv-sub}
+:::
+:::
+
+::: {.callout-soft}
+**Teaching recognition:** UC Davis Outstanding Graduate Student Teaching Award (2019).
+:::
+
+## Mentorship
+
+::: {.cv-item}
+::: {.cv-date}
+2024 – Present
+:::
+::: {.cv-body}
+**Jenny Gardner** [Graduate Student, University of Washington]{.cv-sub}
+:::
+:::
+
+::: {.cv-item}
+::: {.cv-date}
+2022 – 2025
+:::
+::: {.cv-body}
+**Alexandra Dowlin** [NOAA scientist]{.cv-sub}
+:::
+:::
+
+::: {.cv-item}
+::: {.cv-date}
+2022 – 2024
+:::
+::: {.cv-body}
+**Ayomikun Akinrinade** [Graduate Student, University of California, Irvine]{.cv-sub}
+:::
+:::
+
+## Outreach and public engagement
+
+Sharing what we know about fishes, and how scientists work, is a part of how I teach. I enjoy meeting people where they are: at community festivals, in classrooms, at museums, and online.
+
+### Community events and classrooms
+
+::: {.cv-item}
+::: {.cv-date}
+2025 – 2026
+:::
+::: {.cv-body}
+**Scientist**, Fall Fisherman Festival [Seattle, WA]{.cv-sub}
+:::
+:::
+
+::: {.cv-item}
+::: {.cv-date}
+2022 – 2026
+:::
+::: {.cv-body}
+**Presenter**, Ask-a-Scientist [Lakeside Middle School, Seattle, WA]{.cv-sub}
+:::
+:::
+
+::: {.cv-item}
+::: {.cv-date}
+2021
+:::
+::: {.cv-body}
+**Presenter**, STEM Career Workshop for Girl Scouts
+:::
+:::
+
+### Museums and virtual programs
+
+::: {.cv-item}
+::: {.cv-date}
+2021
+:::
+::: {.cv-body}
+**Scientist**, Sci.CORPS Program [Yale Peabody Museum, New Haven, CT]{.cv-sub}
+:::
+:::
+
+::: {.cv-item}
+::: {.cv-date}
+2019 – 2020
+:::
+::: {.cv-body}
+**Scientist Educator**, Skype A Scientist
+:::
+:::
+
+::: {.cv-item}
+::: {.cv-date}
+2016 – 2020
+:::
+::: {.cv-body}
+**Presenter**, Biodiversity Day [Bohart Museum, Davis, CA]{.cv-sub}
+:::
+:::
+
+### Scientific community
+
+::: {.cv-item}
+::: {.cv-date}
+2019
+:::
+::: {.cv-body}
+**Advisor**, Ask-An-Expert Booth [Division of Phylogenetics and Comparative Biology, annual SICB meeting]{.cv-sub}
+:::
+:::
+
+::: {.cv-item}
+::: {.cv-date}
+2016
+:::
+::: {.cv-body}
+**Organizer & co-founder**, Graduate Group in Ecology Open Lab Meetings [UC Davis]{.cv-sub}
+:::
+:::

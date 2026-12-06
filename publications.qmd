@@ -1,0 +1,205 @@
+---
+title: "Publications"
+toc: true
+execute:
+  echo: false
+  warning: false
+  message: false
+---
+
+::: {.lede}
+Live citation counts and full indexing are on my [Google Scholar profile](https://scholar.google.com/citations?user=bPl6_58AAAAJ&hl=en).
+:::
+
+<!-- ## Manuscripts in Progress -->
+
+<!-- ::: {.pub-list} -->
+<!-- ::: {.pub-row} -->
+<!-- ::: {.pub-citation} -->
+<!-- **Friedman, S. T.**, Hoff, G. R., Anderson, C. B., Rojas, P. G., & Laman, E. A. Standardizing density factors for volumetric haul weight estimation in Alaska groundfish surveys. [In review]{.pub-badge} -->
+<!-- ::: -->
+<!-- ::: {.pub-buttons} -->
+<!-- <span class="pub-slot-spacer"></span> -->
+<!-- <span class="pub-link pub-pdf pub-off" title="PDF not yet available">PDF</span> -->
+<!-- ::: -->
+<!-- ::: -->
+<!-- ::: -->
+
+```{r}
+#| output: asis
+
+`%||%` <- function(a, b) {
+  if (!is.null(a) && length(a) > 0 && !is.na(a) && nzchar(trimws(as.character(a)))) a else b
+}
+
+# Safe field getter (avoids `$` partial matching)
+g <- function(item, key) {
+  v <- item[[key]]
+  if (is.null(v)) "" else v
+}
+
+clean_bib_text <- function(x) {
+  x <- gsub("{\\'a}", "á", x, fixed = TRUE)
+  x <- gsub("{\\'e}", "é", x, fixed = TRUE)
+  x <- gsub("{\\'i}", "í", x, fixed = TRUE)
+  x <- gsub("{\\'\\i}", "í", x, fixed = TRUE)
+  x <- gsub("{\\'o}", "ó", x, fixed = TRUE)
+  x <- gsub("{\\'u}", "ú", x, fixed = TRUE)
+  x <- gsub("{\\~n}", "ñ", x, fixed = TRUE)
+  x <- gsub("{\\~N}", "Ñ", x, fixed = TRUE)
+  x <- gsub('{\\"a}', "ä", x, fixed = TRUE)
+  x <- gsub('{\\"e}', "ë", x, fixed = TRUE)
+  x <- gsub('{\\"i}', "ï", x, fixed = TRUE)
+  x <- gsub('{\\"o}', "ö", x, fixed = TRUE)
+  x <- gsub('{\\"u}', "ü", x, fixed = TRUE)
+  x <- gsub("\\&", "&", x, fixed = TRUE)
+  x <- gsub("--", "–", x, fixed = TRUE)
+  x <- gsub("{", "", x, fixed = TRUE)
+  x <- gsub("}", "", x, fixed = TRUE)
+  trimws(x)
+}
+
+# "Last, F. and Last, F. and ..." -> "Last, F., Last, F., & Last, F." with my name in bold
+format_authors <- function(a) {
+  parts <- trimws(strsplit(a, " and ", fixed = TRUE)[[1]])
+  parts <- ifelse(grepl("^Friedman, S", parts), paste0("**", parts, "**"), parts)
+  n <- length(parts)
+  if (n <= 1) return(paste(parts, collapse = ""))
+  if (n == 2) return(paste(parts, collapse = " & "))
+  paste0(paste(parts[-n], collapse = ", "), ", & ", parts[n])
+}
+
+# Resolve project root so file.exists() works regardless of knitr working directory
+proj_dir <- tryCatch({
+  inp <- knitr::current_input(dir = TRUE)
+  if (!is.null(inp) && nzchar(inp)) normalizePath(dirname(inp), mustWork = FALSE) else getwd()
+}, error = function(e) getwd())
+
+bib_path <- if (file.exists(file.path(proj_dir, "publications.bib"))) {
+  file.path(proj_dir, "publications.bib")
+} else {
+  "publications.bib"
+}
+bib_lines <- readLines(bib_path, warn = FALSE)
+
+entries <- list()
+cur_type <- NULL
+cur_key <- NULL
+cur_fields <- list()
+
+for (line in bib_lines) {
+  trimmed <- trimws(line)
+  if (!nzchar(trimmed) || startsWith(trimmed, "%")) next
+
+  if (grepl("^@[a-zA-Z]+\\s*\\{", trimmed)) {
+    if (!is.null(cur_key)) {
+      entries[[length(entries) + 1]] <- c(list(type = cur_type, key = cur_key), cur_fields)
+    }
+    cur_type <- tolower(sub("^@([a-zA-Z]+)\\s*\\{.*$", "\\1", trimmed))
+    cur_key <- sub("^@[a-zA-Z]+\\s*\\{\\s*([^,]+),.*$", "\\1", trimmed)
+    cur_fields <- list()
+  } else if (grepl("^[a-zA-Z0-9_-]+\\s*=\\s*\\{", trimmed) && !is.null(cur_key)) {
+    fname <- tolower(trimws(sub("\\s*=.*$", "", trimmed)))
+    fval <- sub("^[a-zA-Z0-9_-]+\\s*=\\s*\\{(.*)\\}\\s*,?\\s*$", "\\1", trimmed)
+    if (fname %in% c("doi", "url", "pdf")) {
+      fval <- gsub("{", "", fval, fixed = TRUE)
+      fval <- gsub("}", "", fval, fixed = TRUE)
+      cur_fields[[fname]] <- trimws(fval)
+    } else {
+      cur_fields[[fname]] <- clean_bib_text(fval)
+    }
+  }
+}
+
+if (!is.null(cur_key)) {
+  entries[[length(entries) + 1]] <- c(list(type = cur_type, key = cur_key), cur_fields)
+}
+
+years <- vapply(entries, function(x) {
+  yr <- suppressWarnings(as.integer(g(x, "year") %||% "0"))
+  if (is.na(yr)) 0L else yr
+}, integer(1))
+
+ord <- order(years, decreasing = TRUE)
+entries <- entries[ord]
+years <- years[ord]
+
+for (yr in unique(years)) {
+  heading_yr <- if (yr > 0L) as.character(yr) else "Forthcoming"
+  cat(sprintf("\n## %s\n\n::: {.pub-list}\n\n", heading_yr))
+
+  for (item in entries[years == yr]) {
+    authors <- format_authors(g(item, "author"))
+    title <- g(item, "title")
+    note <- if (nzchar(g(item, "note"))) sprintf(" [%s]{.pub-badge}", g(item, "note")) else ""
+
+    if (identical(item$type, "incollection")) {
+      ed <- if (nzchar(g(item, "editor"))) paste0(" In ", g(item, "editor"), " (eds.),") else " In"
+      pub <- if (nzchar(g(item, "publisher"))) paste0(" ", g(item, "publisher"), ".") else ""
+      venue <- sprintf("%s *%s*.%s", ed, g(item, "booktitle"), pub)
+    } else {
+      vol <- if (nzchar(g(item, "volume"))) paste0(" ", g(item, "volume")) else ""
+      num <- if (nzchar(g(item, "number"))) paste0("(", g(item, "number"), ")") else ""
+      pages <- if (nzchar(g(item, "pages"))) paste0(": ", g(item, "pages")) else ""
+      venue <- sprintf(" *%s*%s%s%s.", g(item, "journal"), vol, num, pages)
+    }
+
+    # Secondary button slot (DOI or Link, or invisible spacer so PDF stays aligned)
+    doi_val <- g(item, "doi")
+    url_val <- g(item, "url")
+    if (nzchar(doi_val)) {
+      doi_clean <- sub("^https?://(dx\\.)?doi\\.org/", "", doi_val)
+      target_url <- if (nzchar(url_val)) url_val else paste0("https://doi.org/", doi_clean)
+      sec_btn <- sprintf('<a href="%s" class="pub-link pub-doi" target="_blank" rel="noopener">DOI</a>', target_url)
+    } else if (nzchar(url_val)) {
+      sec_btn <- sprintf('<a href="%s" class="pub-link pub-doi" target="_blank" rel="noopener">Link</a>', url_val)
+    } else {
+      sec_btn <- '<span class="pub-slot-spacer"></span>'
+    }
+
+    # Primary PDF button slot: live link if URL or local file exists, greyed out otherwise
+    pdf_val <- g(item, "pdf")
+    pdf_ok <- FALSE
+    pdf_href <- pdf_val
+    if (nzchar(pdf_val)) {
+      if (grepl("^https?://", pdf_val)) {
+        pdf_ok <- TRUE
+        pdf_href <- pdf_val
+      } else {
+        decoded_rel <- utils::URLdecode(pdf_val)
+        cand1 <- file.path(proj_dir, decoded_rel)
+        cand2 <- file.path(proj_dir, pdf_val)
+        if (file.exists(cand1) || file.exists(cand2) || file.exists(decoded_rel) || file.exists(pdf_val)) {
+          pdf_ok <- TRUE
+          # Use URL-encoded path for spaces in filenames so browser links don't break
+          pdf_href <- utils::URLencode(decoded_rel, reserved = FALSE)
+        }
+      }
+    }
+
+    pdf_btn <- if (pdf_ok) {
+      target_attr <- if (grepl("^https?://", pdf_href)) ' target="_blank" rel="noopener"' else ''
+      sprintf('<a href="%s" class="pub-link pub-pdf"%s>PDF</a>', pdf_href, target_attr)
+    } else {
+      '<span class="pub-link pub-pdf pub-off" title="PDF not yet available">PDF</span>'
+    }
+
+    cat("::: {.pub-row}\n")
+    cat("::: {.pub-citation}\n")
+    cat(sprintf(
+      "%s (%s). %s.%s%s\n",
+      authors,
+      if (yr > 0L) yr else "forthcoming",
+      title,
+      venue,
+      note
+    ))
+    cat(":::\n")
+    cat("::: {.pub-buttons}\n")
+    cat(sprintf("%s %s\n", sec_btn, pdf_btn))
+    cat(":::\n")
+    cat(":::\n\n")
+  }
+  cat(":::\n")
+}
+```

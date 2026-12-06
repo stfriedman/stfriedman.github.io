@@ -1,0 +1,38 @@
+---
+title: "Sarah T. Friedman"
+toc: false
+about:
+  template: jolla
+  image: images/sarah2.png
+  image-shape: round
+  links:
+    - icon: mortarboard-fill
+      text: Google Scholar
+      href: https://scholar.google.com/citations?user=bPl6_58AAAAJ&hl=en
+    - icon: github
+      text: GitHub
+      href: https://github.com/stfriedman
+    - icon: file-earmark-person
+      text: CV
+      href: cv.qmd
+    - icon: envelope
+      text: Email
+      href: mailto:sarah.friedman@noaa.gov
+---
+
+::: {.lede}
+Research Fish Biologist at **NOAA Fisheries — Alaska Fisheries Science Center** (Seattle, WA) and **Affiliate Faculty** in the **School of Aquatic and Fishery Sciences, University of Washington**.
+:::
+
+<!-- ::: {.chips} -->
+<!-- [Macroevolution]{.chip} [Functional morphology]{.chip} [Systematics]{.chip} [Phylogenetic comparative methods]{.chip}  -->
+<!-- ::: -->
+
+I am broadly interested in the ecological mechanisms that shape the evolution and diversification of marine fishes. My work combines functional morphology, phylogenetics, and comparative methods — frequently in `R` — to understand the selective pressures that drive morphological diversification.
+
+Previously, I was a Hutchinson Environmental Postdoctoral Fellow at Yale University (2020–2021), and I earned my Ph.D. in Ecology at UC Davis (2020) in Dr. Peter C. Wainwright's lab.
+
+
+
+[Explore my research →](research.qmd){.btn-soft} [Publications →](publications.qmd){.btn-soft} [Teaching & outreach →](teaching.qmd){.btn-soft} [Data tools →](tools.qmd){.btn-soft}
+

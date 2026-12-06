@@ -1,0 +1,144 @@
+---
+title: "Research"
+toc: true
+---
+
+::: {.lede}
+I am broadly interested in the ecological mechanisms that shape the evolution and diversification of marine fishes. My work combines functional morphology, phylogenetics, and comparative methods to understand the selective pressures that drive morphological diversification, and asks where, when, and why fishes evolve new forms.
+:::
+
+Fishes are the most species-rich vertebrates and occupy nearly every aquatic habitat, from coral reefs and estuaries to the deepest ocean trenches. That makes them an ideal system for asking how ecology and biomechanics translate into the diversity of body forms we see today. Much of my work builds on large morphological datasets measured from museum specimens (including collections at the Smithsonian) that capture body shape across thousands of species, which I pair with time-calibrated phylogenies and modern comparative methods.
+
+## Habitat and the evolution of body shape
+
+:::: {.columns}
+
+::: {.column width="62%"}
+Body shape reflects how a fish swims, feeds, and avoids being eaten, so changes in habitat can change the selective landscape. A thread running through my work is asking whether living in a particular habitat produces novel body shapes, and whether it changes how fast shape evolves.
+
+- Fishes that live in constant contact with the bottom do not need to expend as much energy swimming, and so are freed from the demands of a streamlined body. We examined how diversification of body shape differs along the **benthic–pelagic axis** across marine fishes.
+- We compared **locomotion modes** to ask how the way a fish moves influences the evolution of its body shape.
+- Comparing **marine and freshwater radiations**, we asked whether similar, parallel outcomes are driven by the same evolutionary processes, or by different ones.
+:::
+
+::: {.column width="4%"}
+:::
+
+::: {.column width="34%"}
+![Comparative analysis of body shape across fishes](images/pylo_fig.png){fig-alt="Phylogeny-based figure from my work on body shape diversification in fishes"}
+:::
+
+::::
+
+::: {.paper-list}
+
+**Key papers**
+
+- [Friedman, Price, Corn, Larouche, Martinez & Wainwright (2020)](https://doi.org/10.1098/rspb.2020.1053). Body shape diversification along the benthic–pelagic axis in marine fishes. *Proc. R. Soc. B*
+- [Friedman, Price & Wainwright (2021)](https://doi.org/10.1093/iob/obab016). The effect of locomotion mode on body shape evolution in teleost fishes. *Integr. Org. Biol.*
+- [Friedman, Collyer, Price & Wainwright (2021)](https://doi.org/10.1093/sysbio/syab080). Divergent processes drive parallel evolution in marine and freshwater fishes. *Syst. Biol.*
+
+:::
+
+## The deep sea and high latitudes as engines of diversification
+
+The deep sea holds the great majority of the ocean's habitable volume, yet most marine fish species live in shallow water. Together with collaborators, I have worked on how fishes colonized the deep ocean and what happened to their bodies once they got there.
+
+**The deep sea is a hot spot of body shape evolution.** Analyzing more than 3,000 species, we found that deep-sea fishes occupy a broader range of body shapes than their shallow-water relatives and evolve new shapes faster, consistent with relaxed pressure for fast, powerful swimming in the dark of the deep ocean.
+
+**Alternating regimes over 200 million years.** The species-richness gap between shallow and deep water is better explained by alternating phases that favored shallow versus deep diversification than by any single factor. Warm, high-sea-level periods fueled shallow-water diversification, while deep-sea colonization and speciation were favored during cooling episodes.
+
+**A latitudinal gradient of deep-sea invasions.** Together with Martha Muñoz, I showed that the high-latitude fish clades with the fastest speciation rates also have elevated rates of depth evolution, producing a gradient of deep-sea invasions concentrated toward the poles. We interpret this through the temperature structure of the ocean: the relatively uniform water column at high latitudes presents a lower thermal barrier to moving between shallow and deep water than the steep thermal gradient of the tropics.
+
+**High latitudes as a crucible of shape diversification.** Extending this idea, we found that marine fish body shape diversity is higher at high temperate latitudes than in the tropics, underpinned by faster body shape evolution in polar and subpolar fishes. Candidate drivers include antifreeze proteins that opened up cold-water habitats, periodic environmental disturbance from cycles of warming and cooling, and repeated transitions along the depth gradient.
+
+**Not all deep-sea habitats are alike.** Using nearly 3,000 deep-sea species, we showed that increasing depth promotes body shape diversification in benthic, demersal, and pelagic fishes alike, but through different routes. For benthic fishes, evolutionary rate rises more strongly with depth than diversity does, while the reverse is true for pelagic fishes, whose diversity appears to reflect more varied, independent colonization routes. Together, this reveals a mosaic of pathways to deep-sea body plan diversity.
+
+::: {.paper-list}
+
+**Key papers**
+
+- [Santos, Friedman & Martinez (2025)](https://doi.org/10.1093/evolut/qpaf207). Distinct evolutionary signatures underlie body shape diversity across deep sea habitats. *Evolution*
+- [Burns, Friedman, Corn, Larouche, Price, Wainwright & Burress (2024)](https://doi.org/10.1093/evlett/qrae020). High latitude ocean habitats are a crucible of fish body shape diversification. *Evol. Lett.*
+- [Friedman & Muñoz (2023)](https://doi.org/10.1038/s41467-023-36501-4). A latitudinal gradient of deep-sea invasions for marine fishes. *Nat. Commun.*
+- [Miller, Martinez, Friedman, Wainwright, Price & Tornabene (2022)](https://doi.org/10.1073/pnas.2123544119). Alternating regimes of shallow and deep diversification in marine fishes. *PNAS*
+- [Martinez, Friedman, Corn, Larouche, Price & Wainwright (2021)](https://doi.org/10.1111/ele.13785). The deep sea is a hot spot of fish body shape evolution. *Ecol. Lett.*
+
+:::
+
+## Function, innovation, and convergence
+
+Form and function are tightly linked in fishes, and changes in how they feed or defend themselves can reshape the evolution of an entire lineage.
+
+### Feeding and reef diversification
+
+On coral reefs, the rise of biting as a feeding mode during the Cenozoic helped fuel body shape diversification. Related work asks how reef living favors maneuverable body shapes, and whether a key innovation like the pharyngognathous jaw ("a second set of jaws" in the throat) unlocked ecological and morphological diversification. More broadly, the spiny-rayed fishes underwent a prolonged expansion of morphology following the end-Cretaceous extinction.
+
+### Fin spines {#fin-spines}
+
+:::: {.columns}
+
+::: {.column width="62%"}
+Fin spines are a common defense in fishes. We found that fish tend to use fin spines to maximize their body dimensions, making them harder for gape-limited predators to swallow, and that this has left a macroevolutionary signature on body form across teleosts.
+:::
+
+::: {.column width="4%"}
+:::
+
+::: {.column width="34%"}
+![Fin spines and body form (Price et al. 2015)](images/spines_fig.png){fig-alt="Figure from the study of fin spines and body form evolution across teleosts"}
+:::
+
+::::
+
+### Convergence in surgeonfishes {#surgeonfish}
+
+:::: {.columns}
+
+::: {.column width="62%"}
+Interested in evolutionary convergence, I studied the surgeonfishes (family Acanthuridae), where multiple species have shifted from herbivory to a planktivorous, midwater lifestyle. Planktivory is a fairly dramatic transition, requiring species to swim in midwater, locating and capturing minuscule organisms. By modeling continuous character evolution, we found that while these species converge in certain traits, they remain under morphological constraints that prevent them from reaching the optimal form for pelagic feeding.
+:::
+
+::: {.column width="4%"}
+:::
+
+::: {.column width="34%"}
+![Convergence in planktivorous surgeonfishes (Friedman et al. 2016)](images/surgeonfish_fig.png){fig-alt="Figure from the study of morphological convergence in planktivorous surgeonfishes"}
+:::
+
+::::
+
+::: {.paper-list}
+
+**Key papers**
+
+- [Corn, Friedman, Burress, Martinez, Larouche, Price & Wainwright (2022)](https://doi.org/10.1073/pnas.2119828119). The rise of biting during the Cenozoic fueled reef fish body shape diversification. *PNAS*
+- [Ghezelayagh, Harrington, Friedman & Near (2022)](https://doi.org/10.1038/s41559-022-01801-3). Prolonged morphological expansion of the hyperdiverse spiny-rayed fishes following the end-Cretaceous. *Nat. Ecol. Evol.*
+- [Larouche et al. (2020)](https://doi.org/10.1007/s00338-020-01976-w). Reef-associated fishes have more maneuverable body shapes at a macroevolutionary scale. *Coral Reefs*
+- [Larouche et al. (2020)](https://doi.org/10.1093/cz/zoaa048). Do key innovations unlock diversification? The impact of pharyngognathy in acanthomorph fishes. *Curr. Zool.*
+- [Price, Friedman & Wainwright (2015)](https://doi.org/10.1098/rspb.2015.1428). How predation shaped fish: the impact of fin spines on body form evolution across teleosts. *Proc. R. Soc. B*
+- [Friedman, Price, Hoey & Wainwright (2016)](https://doi.org/10.1111/jeb.12837). Ecomorphological convergence in planktivorous surgeonfishes. *J. Evol. Biol.*
+
+:::
+
+
+## Comparative methods, data, and shared resources
+
+Answering macroevolutionary questions requires good data and good methods, and I am invested in building both.
+
+- **Methods.** Collaborating on methods that combine phylogenetic trait imputation with structural equation models to separate direct from indirect associations among traits, and on spatially varying coefficient models (implemented in `sdmTMB`) that improve ecological inference from species distribution models.
+- **Morphological data.** Co-developing a body shape morphospace of teleost fishes and the **FishShapes** dataset of functionally relevant measurements of shape and size on three dimensions.
+- **Teaching with data.** A practical guide to a specimen-based, quantitative undergraduate research experience for phenomics (see [Teaching](teaching.qmd)).
+- **International synthesis.** Collaborating and leading workshops with the CESAB / Phenofish initiative on global fish functional diversity.
+
+::: {.paper-list}
+
+**Key papers**
+
+- [Thorson, Friedman & Wainwright (2023)](https://doi.org/10.1111/2041-210X.14076). Identifying direct and indirect associations among traits by merging phylogenetic trait imputation and structural equation models. *Methods Ecol. Evol.*
+- [Thorson, Barnes, Friedman, Morano & Siple (2023)](https://doi.org/10.1111/ecog.06510). Spatially varying coefficient models can improve ecological inferences from species distribution models. *Ecography*
+- [Price & Friedman (2022)](https://doi.org/10.1002/ecy.3829). FishShapes v1: functionally relevant measurements of teleost shape and size on three dimensions. *Ecology*
+- [Price, Friedman, Corn, Martinez, Larouche & Wainwright (2019)](https://doi.org/10.1093/icb/icz115). Building a body shape morphospace of teleostean fishes. *Integr. Comp. Biol.*
+- [Price, Larouche, Friedman, Corn, Wainwright & Martinez (2020)](https://doi.org/10.1093/iob/obaa004). A CURE for a major challenge in phenomics. *Integr. Org. Biol.*
+
+:::

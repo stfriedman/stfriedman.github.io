@@ -1,0 +1,76 @@
+---
+title: "Tools & Data Products"
+toc: false
+---
+
+::: {.lede}
+Much of my work at the Alaska Fisheries Science Center is building the infrastructure that makes survey data accurate, reproducible, and ready for management.
+:::
+
+## Code & pipelines
+
+::: {.info-grid}
+
+::: {.info-card}
+[Software]{.card-meta}
+[EffortDataChecking]{.card-title}
+
+An `R`-based tool for in-season checks of survey effort data, catching problems while the vessel is still at sea.
+
+<!-- Add repo link: [GitHub →](https://github.com/...) -->
+:::
+
+::: {.info-card}
+[Software]{.card-meta}
+[racebase_species_checks]{.card-title}
+
+Flags spatial and biological outliers against historical GAP data during real-time data collection.
+
+<!-- Add repo link -->
+:::
+
+::: {.info-card}
+[Workflow]{.card-meta}
+[GAP computing]{.card-title}
+
+Stewardship of Groundfish Assessment Program (GAP) computing and `gap_products` GitHub workflows, including governance practices for shared code.
+
+<!-- Add repo link -->
+:::
+
+::: {.info-card}
+[Infrastructure]{.card-meta}
+[Taxonomic database]{.card-title}
+
+A rebuilt backend taxonomic database that automates nomenclature updates across survey systems.
+:::
+
+:::
+
+## Survey operations
+
+::: {.info-grid}
+
+::: {.info-card}
+[Method + tool]{.card-meta}
+[Volumetric standardization]{.card-title}
+
+Species-specific volumetric density protocols and a macro-enabled Smartsheet tool that streamlines large-catch calculations at sea. A manuscript and technical memo on standardizing density factors is in review.
+:::
+
+::: {.info-card}
+[Application]{.card-meta}
+[RACE Survey App]{.card-title}
+
+Directed redevelopment of the app as a searchable hub for operational procedures, safety protocols (e.g., SASH), and onboarding.
+:::
+
+::: {.info-card}
+[Guides]{.card-meta}
+[Alaska field guides]{.card-title}
+
+Redesigned *A Field Guide to Alaska Fishes* and *A Field Guide to Alaska Invertebrates (I–III)* with range maps, updated descriptions, and field-ready layouts.
+:::
+
+:::
+
