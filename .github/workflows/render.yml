@@ -1,7 +1,7 @@
 cat <<'EOF' > .github/workflows/render.yml
 name: Render and Commit Quarto Site
 
-on:
+"on":
   push:
     branches: [main]
     paths-ignore:
