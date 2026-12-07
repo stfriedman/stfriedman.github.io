@@ -15,9 +15,7 @@ Much of my work at the Alaska Fisheries Science Center is building the infrastru
 [Software]{.card-meta}
 [EffortDataChecking]{.card-title}
 
-An `R`-based tool for in-season checks of survey effort data, catching problems while the vessel is still at sea.
-
-<!-- Add repo link: [GitHub →](https://github.com/...) -->
+An `R`-based package for in-season checks of survey effort data, catching problems while the vessel is still at sea. [GitHub →](https://github.com/afsc-gap-products/EffortDataTools) 
 :::
 
 ::: {.info-card}
@@ -33,16 +31,16 @@ Flags spatial and biological outliers against historical GAP data during real-ti
 [Workflow]{.card-meta}
 [GAP computing]{.card-title}
 
-Stewardship of Groundfish Assessment Program (GAP) computing and `gap_products` GitHub workflows, including governance practices for shared code.
+Stewardship of Groundfish Assessment Program (GAP) computing and `gap_products` GitHub workflows, including governance practices for shared code. [GitHub →](https://github.com/afsc-gap-products)
 
-<!-- Add repo link -->
+
 :::
 
 ::: {.info-card}
 [Infrastructure]{.card-meta}
 [Taxonomic database]{.card-title}
 
-A rebuilt backend taxonomic database that automates nomenclature updates across survey systems.
+A rebuilt backend taxonomic database that automates nomenclature updates across survey systems. [GitHub →](https://github.com/afsc-gap-products/gap_taxonomy)
 :::
 
 :::
@@ -62,14 +60,14 @@ Species-specific volumetric density protocols and a macro-enabled Smartsheet too
 [Application]{.card-meta}
 [RACE Survey App]{.card-title}
 
-Directed redevelopment of the app as a searchable hub for operational procedures, safety protocols (e.g., SASH), and onboarding.
+Directed redevelopment of the app as a searchable hub for operational procedures, safety protocols (e.g., SASH), and onboarding. [Website →](https://afsc-gap-products.github.io/RACE_Survey_App/index.html)
 :::
 
 ::: {.info-card}
 [Guides]{.card-meta}
 [Alaska field guides]{.card-title}
 
-Redesigned *A Field Guide to Alaska Fishes* and *A Field Guide to Alaska Invertebrates (I–III)* with range maps, updated descriptions, and field-ready layouts.
+Redesigned *A Field Guide to Alaska Fishes* and *A Field Guide to Alaska Invertebrates (I–III)* with range maps, updated descriptions, and field-ready layouts. [PDFs →](https://drive.google.com/drive/folders/1R9p3mFmnTpG9oINQBnY_PP9--tLy9RJI?usp=sharing)
 :::
 
 :::

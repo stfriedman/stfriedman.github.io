@@ -40,9 +40,9 @@ Body shape reflects how a fish swims, feeds, and avoids being eaten, so changes 
 
 :::
 
-## The deep sea and high latitudes as engines of diversification
+## Ecological engines of diversification
 
-The deep sea holds the great majority of the ocean's habitable volume, yet most marine fish species live in shallow water. Together with collaborators, I have worked on how fishes colonized the deep ocean and what happened to their bodies once they got there.
+The deep sea holds the great majority of the ocean's habitable volume, yet most marine fish species live in shallow water. Together with collaborators, I have worked on how fishes colonized the deep ocean and what happened quato their bodies once they got there.
 
 **The deep sea is a hot spot of body shape evolution.** Analyzing more than 3,000 species, we found that deep-sea fishes occupy a broader range of body shapes than their shallow-water relatives and evolve new shapes faster, consistent with relaxed pressure for fast, powerful swimming in the dark of the deep ocean.
 

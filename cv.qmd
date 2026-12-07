@@ -9,16 +9,6 @@ toc: true
 ::: {.cv-header}
 
 ::: {.cv-header-block}
-[Current positions]{.cv-label}
-
-**Research Fish Biologist**  
-NOAA Fisheries, Alaska Fisheries Science Center
-
-**Affiliate Faculty**  
-School of Aquatic and Fishery Sciences, University of Washington
-:::
-
-::: {.cv-header-block}
 [Contact]{.cv-label}
 
 <i class="bi bi-envelope"></i> [sarah.friedman@noaa.gov](mailto:sarah.friedman@noaa.gov)  
@@ -90,7 +80,7 @@ Seattle, WA 98115
 
 ## Publications
 
-My 24 peer-reviewed articles, with PDFs and DOIs, are listed on the [Publications](publications.qmd) page.
+My peer-reviewed articles, with PDFs and DOIs, are listed on the [Publications](publications.qmd) page.
 
 ### Manuscripts in progress
 
