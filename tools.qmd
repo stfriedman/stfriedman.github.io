@@ -71,17 +71,19 @@ Redesigned *A Working Field Guide to Trawl-Caught Fishes* and *A Field Guide to 
 
 <div class="guide-grid">
   <a class="guide-card" href="https://drive.google.com/file/d/1TrQBiYUewne3EtMD0ofD6Ny_nNQ4ywa6/view?usp=drive_link" target="_blank" rel="noopener">
-    <img src="images/fish_guide.png" alt="Cover of A Working Field Guide to Trawl-Caught Fishes">
+    <img src="images/fish_guide.png" alt="Cover of Fish Guide">
   </a>
+
   <a class="guide-card" href="https://drive.google.com/file/d/1Rf2bQxCDA-1fq9XZWHNZA6CfQUhe4yXr/view?usp=drive_link" target="_blank" rel="noopener">
-    <img src="images/invert_guide1.png" alt="Cover of A Field Guide to Alaskan Benthic Invertebrates Volume 1">
+    <img src="images/invert_guide1.png" alt="Cover of Inverts Vol. 1">
   </a>
+  
   <a class="guide-card" href="https://drive.google.com/file/d/1UISiEAlDNCt-2wbSF02nh_14qgq95zCF/view?usp=drive_link" target="_blank" rel="noopener">
-    <img src="images/invert_guide2.png" alt="Cover of A Field Guide to Alaskan Benthic Invertebrates Volume 2">
+    <img src="images/invert_guide2.png" alt="Cover of Inverts Vol. 2">
   </a>
+  
   <a class="guide-card" href="https://drive.google.com/file/d/1YgZCGpRtulNAkOzneWcUblAXWSq9-VJ4/view?usp=drive_link" target="_blank" rel="noopener">
-    <img src="images/invert_guide3.png" alt="Cover of A Field Guide to Alaskan Benthic Invertebrates Volume 3">
+    <img src="images/invert_guide3.png" alt="Cover of Inverts Vol. 3">
   </a>
 </div>
 :::
-
