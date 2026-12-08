@@ -137,7 +137,7 @@ for (yr in unique(years)) {
     if (nzchar(doi_val)) {
       doi_clean <- sub("^https?://(dx\\.)?doi\\.org/", "", doi_val)
       target_url <- if (nzchar(url_val)) url_val else paste0("https://doi.org/", doi_clean)
-      sec_btn <- sprintf('<a href="%s" class="pub-link pub-doi" target="_blank" rel="noopener">DOI</a>', target_url)
+      sec_btn <- sprintf('<a href="%s" class="pub-link pub-doi" target="_blank" rel="noopener">Link</a>', target_url)
     } else if (nzchar(url_val)) {
       sec_btn <- sprintf('<a href="%s" class="pub-link pub-doi" target="_blank" rel="noopener">Link</a>', url_val)
     } else {

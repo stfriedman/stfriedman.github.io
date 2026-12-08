@@ -633,6 +633,8 @@ p + h3 {
   height: auto;
 }
 
+
+
 /* ---------- Teaching & outreach ---------- */
 .outreach-group {
   margin-top: 0.4rem;
@@ -663,13 +665,24 @@ p + h3 {
   text-align: left;
 }
 
-/* ---------- Alaska Field Guides ---------- */
+/* A card that is two columns wide in the 3-column .info-grid */
+.info-card-double {
+  grid-column: span 2;
+}
+
+/* When the grid is down to 1 column there is no room to span 2 */
+@media (max-width: 600px) {
+  .info-card-double {
+    grid-column: 1 / -1;
+  }
+}
+
+/* ---------- Alaska Field Guides: horizontal row ---------- */
 .guide-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr)); /* always 2 across */
+  grid-template-columns: repeat(4, minmax(0, 1fr));   /* one horizontal row */
   gap: 1rem;
-  max-width: 520px;
-  margin: 1rem 0 2rem;
+  margin: 1rem 0 0.5rem;
 }
 
 .guide-card p { margin: 0; }
@@ -678,8 +691,7 @@ p + h3 {
 .guide-card img {
   display: block;
   width: 100%;
-  max-height: 240px;
-  object-fit: cover;
+  height: auto;            /* show the whole cover, no cropping */
   border-radius: 6px;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
   transition: transform 0.15s ease, box-shadow 0.15s ease;
@@ -688,4 +700,11 @@ p + h3 {
 .guide-card:hover img {
   transform: translateY(-3px);
   box-shadow: 0 6px 14px rgba(0, 0, 0, 0.18);
+}
+
+/* Narrow screens: 2 x 2 (never a single stacked column) */
+@media (max-width: 700px) {
+  .guide-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }

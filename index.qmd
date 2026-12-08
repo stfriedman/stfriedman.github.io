@@ -1,5 +1,5 @@
 ---
-title: "Sarah T. Friedman"
+title: "Dr. Sarah T. Friedman"
 toc: false
 about:
   template: jolla

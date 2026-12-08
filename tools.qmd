@@ -54,6 +54,9 @@ A rebuilt backend taxonomic database that automates nomenclature updates across 
 Species-specific volumetric density protocols and a macro-enabled Smartsheet tool that streamlines large-catch calculations at sea. A manuscript and technical memo on standardizing density factors is in review.
 :::
 
+
+
+
 ::: {.info-card}
 [Application]{.card-meta}
 [RACE Survey App]{.card-title}
@@ -61,7 +64,8 @@ Species-specific volumetric density protocols and a macro-enabled Smartsheet too
 Directed redevelopment of the app as a searchable hub for operational procedures, safety protocols (e.g., SASH), and onboarding. [Website →](https://afsc-gap-products.github.io/RACE_Survey_App/index.html)
 :::
 
-::: {.info-card}
+
+::: {.info-card .info-card-double}
 [Guides]{.card-meta}
 [Alaska field guides]{.card-title}
 
@@ -83,10 +87,6 @@ Redesigned *A Working Field Guide to Trawl-Caught Fishes* and *A Field Guide to 
 
 ::: {.guide-card}
 [![](images/invert_guide3.png)](https://drive.google.com/file/d/1YgZCGpRtulNAkOzneWcUblAXWSq9-VJ4/view?usp=drive_link)
-:::
-
-:::
-
 :::
 
 :::
