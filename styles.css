@@ -315,6 +315,8 @@ hr {
   box-shadow: 0 2px 10px rgba(16, 42, 67, 0.04);
   font-size: 0.93rem;
   line-height: 1.55;
+  justify-content: flex-start;
+  text-align: left;
 }
 
 .cv-header-block p {
@@ -358,6 +360,42 @@ hr {
   .cv-header {
     grid-template-columns: 1fr;
     gap: 0.5rem;
+  }
+}
+
+/* Top-right CV download button beside page title */
+.cv-title-row {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: -2.6rem;
+  margin-bottom: 1.25rem;
+}
+
+.cv-download-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.45rem 0.85rem;
+  border: 1px solid var(--accent-secondary);
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--accent-primary);
+  background: var(--accent-soft);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.cv-download-btn:hover {
+  background: var(--accent-secondary);
+  color: #fff;
+  text-decoration: none;
+}
+
+@media (max-width: 640px) {
+  .cv-title-row {
+    justify-content: flex-start;
+    margin-top: 0.25rem;
   }
 }
 
@@ -616,4 +654,52 @@ p + h3 {
 
 .callout-soft p {
   margin: 0;
+}
+
+/* ---------- Alaska Field Guides 2x2 Grid ---------- */
+.guide-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  max-width: 520px;
+  margin: 1rem 0 2rem;
+}
+
+.guide-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  text-decoration: none;
+  color: inherit;
+}
+
+.guide-card img {
+  width: 100%;
+  max-height: 240px;
+  object-fit: cover;
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.guide-card:hover img {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.18);
+}
+
+.guide-title {
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 520px) {
+  .guide-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Keep callouts left-aligned */
+.callout {
+  justify-content: flex-start;
+  text-align: left;
 }

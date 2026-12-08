@@ -2,9 +2,14 @@
 title: "Curriculum Vitae"
 toc: true
 ---
-::: {.cv-actions}
-[<i class="bi bi-file-earmark-pdf"></i> Download CV (PDF)](CV/Friedman_CV.pdf){.btn-soft}
-:::
+<!-- ::: {.cv-actions} -->
+<!-- [<i class="bi bi-file-earmark-pdf"></i> Download CV (PDF)](CV/Friedman_CV.pdf){.btn-soft} -->
+<!-- ::: -->
+<div class="cv-title-row">
+  <a class="cv-download-btn" href="files/cv.pdf" download>
+    <i class="bi bi-file-earmark-pdf"></i> Download CV (PDF)
+  </a>
+</div>
 
 ::: {.cv-header}
 

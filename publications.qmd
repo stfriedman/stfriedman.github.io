@@ -11,19 +11,6 @@ execute:
 Live citation counts and full indexing are on my [Google Scholar profile](https://scholar.google.com/citations?user=bPl6_58AAAAJ&hl=en).
 :::
 
-<!-- ## Manuscripts in Progress -->
-
-<!-- ::: {.pub-list} -->
-<!-- ::: {.pub-row} -->
-<!-- ::: {.pub-citation} -->
-<!-- **Friedman, S. T.**, Hoff, G. R., Anderson, C. B., Rojas, P. G., & Laman, E. A. Standardizing density factors for volumetric haul weight estimation in Alaska groundfish surveys. [In review]{.pub-badge} -->
-<!-- ::: -->
-<!-- ::: {.pub-buttons} -->
-<!-- <span class="pub-slot-spacer"></span> -->
-<!-- <span class="pub-link pub-pdf pub-off" title="PDF not yet available">PDF</span> -->
-<!-- ::: -->
-<!-- ::: -->
-<!-- ::: -->
 
 ```{r}
 #| output: asis
