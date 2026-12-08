@@ -32,8 +32,6 @@ Flags spatial and biological outliers against historical GAP data during real-ti
 [GAP computing]{.card-title}
 
 Stewardship of Groundfish Assessment Program (GAP) computing and `gap_products` GitHub workflows, including governance practices for shared code. [GitHub →](https://github.com/afsc-gap-products)
-
-
 :::
 
 ::: {.info-card}
@@ -63,27 +61,32 @@ Species-specific volumetric density protocols and a macro-enabled Smartsheet too
 Directed redevelopment of the app as a searchable hub for operational procedures, safety protocols (e.g., SASH), and onboarding. [Website →](https://afsc-gap-products.github.io/RACE_Survey_App/index.html)
 :::
 
-::: {.info-card style="grid-column: 1 / -1;"}
+::: {.info-card}
 [Guides]{.card-meta}
 [Alaska field guides]{.card-title}
 
 Redesigned *A Working Field Guide to Trawl-Caught Fishes* and *A Field Guide to Alaskan Benthic Invertebrates (Volumes I–III)* with range maps, updated descriptions, and field-ready layouts.
 
-<div class="guide-grid">
-  <a class="guide-card" href="https://drive.google.com/file/d/1TrQBiYUewne3EtMD0ofD6Ny_nNQ4ywa6/view?usp=drive_link" target="_blank" rel="noopener">
-    <img src="images/fish_guide.png" alt="Cover of Fish Guide">
-  </a>
+::: {.guide-grid}
 
-  <a class="guide-card" href="https://drive.google.com/file/d/1Rf2bQxCDA-1fq9XZWHNZA6CfQUhe4yXr/view?usp=drive_link" target="_blank" rel="noopener">
-    <img src="images/invert_guide1.png" alt="Cover of Inverts Vol. 1">
-  </a>
-  
-  <a class="guide-card" href="https://drive.google.com/file/d/1UISiEAlDNCt-2wbSF02nh_14qgq95zCF/view?usp=drive_link" target="_blank" rel="noopener">
-    <img src="images/invert_guide2.png" alt="Cover of Inverts Vol. 2">
-  </a>
-  
-  <a class="guide-card" href="https://drive.google.com/file/d/1YgZCGpRtulNAkOzneWcUblAXWSq9-VJ4/view?usp=drive_link" target="_blank" rel="noopener">
-    <img src="images/invert_guide3.png" alt="Cover of Inverts Vol. 3">
-  </a>
-</div>
+::: {.guide-card}
+[![](images/fish_guide.png)](https://drive.google.com/file/d/1TrQBiYUewne3EtMD0ofD6Ny_nNQ4ywa6/view?usp=drive_link)
+:::
+
+::: {.guide-card}
+[![](images/invert_guide1.png)](https://drive.google.com/file/d/1Rf2bQxCDA-1fq9XZWHNZA6CfQUhe4yXr/view?usp=drive_link)
+:::
+
+::: {.guide-card}
+[![](images/invert_guide2.png)](https://drive.google.com/file/d/1UISiEAlDNCt-2wbSF02nh_14qgq95zCF/view?usp=drive_link)
+:::
+
+::: {.guide-card}
+[![](images/invert_guide3.png)](https://drive.google.com/file/d/1YgZCGpRtulNAkOzneWcUblAXWSq9-VJ4/view?usp=drive_link)
+:::
+
+:::
+
+:::
+
 :::
