@@ -656,46 +656,54 @@ p + h3 {
   margin: 0;
 }
 
-/* ---------- Alaska Field Guides 2x2 Grid ---------- */
-.guide-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 0.65rem;
-  max-width: 100%;
-  margin: 0.75rem 0 0.25rem;
-}
-
-.guide-grid .guide-card {
-  display: block;
-  min-width: 0;
-  text-decoration: none;
-}
-
-.guide-grid .guide-card img {
-  display: block;
-  width: 100%;
-  height: auto;
-  max-height: 170px;
-  object-fit: contain;
-  border-radius: 6px;
-  background: #fff;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
-  transition: transform 0.15s ease, box-shadow 0.15s ease;
-}
-
-.guide-grid .guide-card:hover img {
-  transform: translateY(-2px);
-  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.18);
-}
-
-@media (max-width: 480px) {
-  .guide-grid {
-    grid-template-columns: 1fr;
-  }
-}
 
 /* Keep callouts left-aligned */
 .callout {
   justify-content: flex-start;
   text-align: left;
+}
+
+/* ---------- Alaska Field Guides Horizontal Row ---------- */
+.guide-grid {
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: nowrap;
+  align-items: flex-start;
+  gap: 0.75rem;
+  width: 100%;
+  margin: 0.85rem 0 0.25rem;
+}
+
+.guide-grid > *,
+.guide-grid .guide-card {
+  flex: 1 1 0 !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  display: block;
+  text-decoration: none;
+}
+
+.guide-grid img {
+  display: block;
+  width: 100% !important;
+  height: auto !important;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(16, 42, 67, 0.12);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.guide-grid .guide-card:hover img {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 12px rgba(16, 42, 67, 0.18);
+}
+
+@media (max-width: 560px) {
+  .guide-grid {
+    flex-wrap: wrap;
+  }
+
+  .guide-grid > *,
+  .guide-grid .guide-card {
+    flex: 1 1 calc(50% - 0.4rem) !important;
+  }
 }
