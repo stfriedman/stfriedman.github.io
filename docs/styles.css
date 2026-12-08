@@ -657,7 +657,7 @@ p + h3 {
 }
 
 /* ---------- Alaska Field Guides 2x2 Grid ---------- */
-..guide-grid {
+.guide-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 0.65rem;
