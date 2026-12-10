@@ -3,9 +3,14 @@ title: "Teaching, Mentorship & Outreach"
 toc: true
 ---
 
+
 ::: {.lede}
+
 My teaching is guided by three core tenets: continually tailoring my methods to students, promoting critical thinking through engaging activities, and fostering an inclusive classroom environment. I carry the same approach into mentorship and into sharing fish science with the public.
 :::
+
+
+![FishShapes undergraduate research course](images/fishclass.jpeg)
 
 
 ## Courses and research instruction

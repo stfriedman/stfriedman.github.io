@@ -7,7 +7,12 @@ toc: true
 I am broadly interested in the ecological mechanisms that shape the evolution and diversification of marine fishes. My work combines functional morphology, phylogenetics, and comparative methods to understand the selective pressures that drive morphological diversification, and asks where, when, and why fishes evolve new forms.
 :::
 
+![](images/fam_phylo_labelled.png)
+
+
 Fishes are the most species-rich vertebrates and occupy nearly every aquatic habitat, from coral reefs and estuaries to the deepest ocean trenches. That makes them an ideal system for asking how ecology and biomechanics translate into the diversity of body forms we see today. Much of my work builds on large morphological datasets measured from museum specimens (including collections at the Smithsonian) that capture body shape across thousands of species, which I pair with time-calibrated phylogenies and modern comparative methods.
+
+
 
 ## Habitat and the evolution of body shape
 
@@ -25,7 +30,7 @@ Body shape reflects how a fish swims, feeds, and avoids being eaten, so changes 
 :::
 
 ::: {.column width="34%"}
-![Comparative analysis of body shape across fishes](images/pylo_fig.png){fig-alt="Phylogeny-based figure from my work on body shape diversification in fishes"}
+![Mapping of habitat occupation across the phylogeny of fishes](images/pylo_fig.png){fig-alt="Phylogeny from my work on body shape diversification in fishes"}
 :::
 
 ::::
@@ -49,6 +54,9 @@ The deep sea holds the great majority of the ocean's habitable volume, yet most 
 **Alternating regimes over 200 million years.** The species-richness gap between shallow and deep water is better explained by alternating phases that favored shallow versus deep diversification than by any single factor. Warm, high-sea-level periods fueled shallow-water diversification, while deep-sea colonization and speciation were favored during cooling episodes.
 
 **A latitudinal gradient of deep-sea invasions.** Together with Martha Muñoz, I showed that the high-latitude fish clades with the fastest speciation rates also have elevated rates of depth evolution, producing a gradient of deep-sea invasions concentrated toward the poles. We interpret this through the temperature structure of the ocean: the relatively uniform water column at high latitudes presents a lower thermal barrier to moving between shallow and deep water than the steep thermal gradient of the tropics. [View poster →](images/SICB 2023 poster.pdf){target="_blank" rel="noopener" style="font-weight: 700;"}
+
+![Transition rates between depths by latitude](images/depth_fig.png)
+
 
 **High latitudes as a crucible of shape diversification.** Extending this idea, we found that marine fish body shape diversity is higher at high temperate latitudes than in the tropics, underpinned by faster body shape evolution in polar and subpolar fishes. Candidate drivers include antifreeze proteins that opened up cold-water habitats, periodic environmental disturbance from cycles of warming and cooling, and repeated transitions along the depth gradient.
 

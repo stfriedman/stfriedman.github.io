@@ -3,7 +3,7 @@ title: "Dr. Sarah T. Friedman"
 toc: false
 about:
   template: jolla
-  image: images/sarah2.png
+  image: images/sarah3.jpeg
   image-shape: round
   links:
     - icon: mortarboard-fill
