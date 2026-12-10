@@ -7,7 +7,7 @@ project:
     - images/
 
 website:
-  title: "Sarah T. Friedman"
+  title: "Dr. Sarah T. Friedman"
   description: "Research Fish Biologist · Evolutionary Biology, Functional Morphology & Ichthyology"
   site-url: "https://stfriedman.github.io"
   open-graph: true

@@ -268,6 +268,7 @@ a:hover {
   color: var(--text-muted);
   margin-top: 0.5rem;
   line-height: 1.45;
+  text-align: center !important;
 }
 
 /* ---------- Table of contents ---------- */
