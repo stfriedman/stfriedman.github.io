@@ -42,6 +42,10 @@ website:
 
 format:
   html:
+    include-in-header:
+      - text: |
+          <script data-goatcounter="https://stfriedman.goatcounter.com/count"
+                  async src="//gc.zgo.at/count.js"></script>format:
     theme: cosmo
     css: styles.css
     toc: true
