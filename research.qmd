@@ -143,9 +143,9 @@ Answering macroevolutionary questions requires good data and good methods, and I
 
 **Key papers**
 
-- [Thorson, Friedman & Wainwright (2023)](https://doi.org/10.1111/2041-210X.14076). Identifying direct and indirect associations among traits by merging phylogenetic trait imputation and structural equation models. *Methods Ecol. Evol.*
+- [Thorson et al. (2023)](https://doi.org/10.1111/2041-210X.14076). Identifying direct and indirect associations among traits by merging phylogenetic trait imputation and structural equation models. *Methods Ecol. Evol.*
 - [Thorson, Barnes, Friedman, Morano & Siple (2023)](https://doi.org/10.1111/ecog.06510). Spatially varying coefficient models can improve ecological inferences from species distribution models. *Ecography*
-- [Price & Friedman (2022)](https://doi.org/10.1002/ecy.3829). FishShapes v1: functionally relevant measurements of teleost shape and size on three dimensions. *Ecology*
+- [Price, Friedman, et al. (2022)](https://doi.org/10.1002/ecy.3829). FishShapes v1: functionally relevant measurements of teleost shape and size on three dimensions. *Ecology*
 - [Price, Friedman, Corn, Martinez, Larouche & Wainwright (2019)](https://doi.org/10.1093/icb/icz115). Building a body shape morphospace of teleostean fishes. *Integr. Comp. Biol.*
 - [Price, Larouche, Friedman, Corn, Wainwright & Martinez (2020)](https://doi.org/10.1093/iob/obaa004). A CURE for a major challenge in phenomics. *Integr. Org. Biol.*
 
