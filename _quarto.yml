@@ -45,7 +45,7 @@ format:
     include-in-header:
       - text: |
           <script data-goatcounter="https://stfriedman.goatcounter.com/count"
-                  async src="//gc.zgo.at/count.js"></script>format:
+                  async src="//gc.zgo.at/count.js"></script>
     theme: cosmo
     css: styles.css
     toc: true
